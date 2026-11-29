@@ -401,7 +401,7 @@ public class SkapScreen extends Screen {
             h.t = in(mx, my, pillX[i], areaY + 2, pillW[i], 18) ? 1 : 0; h.tick(dt, 18);
             boolean act = category.equals(CATS[i]);
             int col = act ? alpha(ACC, 0.45f) : alpha(0xFFFFFFFF, 0.08f + 0.06f * clamp01(h.v));
-            int bcol = act ? alpha(ACC2, 0.60f) : alpha(0xFFFFFFFF, 0.12f);
+            int bcol = act ? int bcol = act ? alpha(pal[Theme.ACC2], 0.60f) : alpha(0xFFFFFFFF, 0.12f);;
             box(ctx, pillX[i], areaY + 2, pillW[i], 18, alpha(col, a), alpha(bcol, a));
             text(ctx, CATS[i], pillX[i] + 10, areaY + 7, alpha(TXT, a));
         }
